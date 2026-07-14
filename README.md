@@ -1,6 +1,6 @@
 # Landing Page
 
-A simple, beautiful landing page built with Next.js and Tailwind CSS.
+A simple landing page built with Next.js and Tailwind CSS.
 
 ## Getting Started
 
